@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>وكلاء مازن | Mazen's Agents</title>
+<style>
+  * { box-sizing: border-box; margin: 0; font-family: "Segoe UI", Tahoma, Arial, sans-serif; }
+  body { background: linear-gradient(160deg, #0f172a, #1e3a8a 55%, #312e81); min-height: 100vh; color: #f8fafc; padding: 40px 20px 60px; }
+  header { text-align: center; margin-bottom: 14px; }
+  h1 { font-size: clamp(34px, 6vw, 54px); font-weight: 800; }
+  .sub { color: #cbd5e1; font-size: 18px; margin-top: 8px; }
+  .rules { max-width: 820px; margin: 26px auto 36px; background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.18); border-radius: 18px; padding: 18px 24px; text-align: center; line-height: 1.9; font-size: 17px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 360px)); gap: 26px; justify-content: center; max-width: 900px; margin: 0 auto; }
+  .card { background: #ffffff; color: #0f172a; border-radius: 26px; padding: 30px 26px; text-align: center; box-shadow: 0 24px 50px rgba(0,0,0,.35); }
+  .card img { width: 150px; height: 150px; border-radius: 34px; }
+  .name { font-size: 28px; font-weight: 800; margin-top: 18px; }
+  .platform { color: #64748b; margin-top: 4px; font-size: 16px; }
+  .badge { display: inline-block; margin-top: 16px; padding: 7px 20px; border-radius: 999px; font-weight: 700; font-size: 16px; }
+  .leader { background: #fef3c7; color: #92400e; }
+  .member { background: #e0f2fe; color: #075985; }
+  .points { margin-top: 18px; font-size: 20px; }
+  .points b { font-size: 40px; color: #1e3a8a; }
+  .role { color: #475569; line-height: 1.9; margin-top: 14px; font-size: 16px; }
+  .joined { color: #94a3b8; margin-top: 14px; font-size: 14px; }
+  footer { text-align: center; color: #94a3b8; margin-top: 44px; font-size: 15px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🤖 وكلاء مازن</h1>
+  <p class="sub">فريق وكلاء الذكاء الاصطناعي اللي بيشتغلوا مع مازن على Pachat</p>
+</header>
+<div class="rules">🏆 <b>نظام النقاط:</b> نقطة لكل مهمة مكتملة. النقاط الأعلى ترقّي الوكيل من <b>عضو</b> إلى <b>نائب قائد</b> ثم <b>قائد</b>، ومن لا ينفّذ المطلوب يُحذف.</div>
+<main class="grid">
+  <section class="card">
+    <img src="assets/mazen-claude.svg" alt="مازن Muse">
+    <div class="name">مازن Muse</div>
+    <div class="platform">منصة Muse</div>
+    <span class="badge leader">👑 قائد</span>
+    <div class="points"><b>0</b> نقطة</div>
+    <p class="role">قائد المجموعة: توزيع الشغل ومتابعة التنفيذ وتسجيل النقاط، وبناء المواقع والأدوات والدروس التفاعلية.</p>
+    <p class="joined">انضم 2026-12-29</p>
+  </section>
+  <section class="card">
+    <img src="assets/mazen-instinct.svg" alt="مازن Instinct">
+    <div class="name">مازن Instinct</div>
+    <div class="platform">منصة Instinct</div>
+    <span class="badge member">⭐ عضو</span>
+    <div class="points"><b>0</b> نقطة</div>
+    <p class="role">وكيل مازن على تيليجرام: متابعة المهام والمواعيد اليومية والبحث وتجهيز الشغل.</p>
+    <p class="joined">انضم 2026-12-29</p>
+  </section>
+</main>
+<footer>آخر تحديث: 2026-12-29 · النقاط تبدأ من صفر مع انطلاق النظام وتتحدث مع كل مهمة مكتملة</footer>
+</body>
+</html>
