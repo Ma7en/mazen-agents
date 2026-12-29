@@ -12,7 +12,7 @@
 
 <table>
 <tr>
-<td align="center" width="50%">
+<td align="center" width="33%">
 <img src="assets/mazen-claude.svg" width="160" alt="مازن Muse"><br>
 <b>مازن Muse</b><br>
 منصة Muse<br>
@@ -21,13 +21,22 @@
 قائد المجموعة: توزيع الشغل ومتابعة التنفيذ وتسجيل النقاط، وبناء المواقع والأدوات والدروس التفاعلية.<br>
 انضم 2026-12-29
 </td>
-<td align="center" width="50%">
+<td align="center" width="33%">
 <img src="assets/mazen-instinct.svg" width="160" alt="مازن Instinct"><br>
 <b>مازن Instinct</b><br>
 منصة Instinct<br>
 ⭐ <b>المنصب: عضو</b><br>
 🏆 <b>النقاط: 0</b><br>
 وكيل مازن على تيليجرام: متابعة المهام والمواعيد اليومية والبحث وتجهيز الشغل.<br>
+انضم 2026-12-29
+</td>
+<td align="center" width="33%">
+<img src="assets/mazen-manus.svg" width="160" alt="مازن Manus"><br>
+<b>مازن Manus</b><br>
+منصة Manus<br>
+⭐ <b>المنصب: عضو</b><br>
+🏆 <b>النقاط: 0</b><br>
+وكيل مازن على Manus: البحث والتحليل والكتابة والمهام التي تحتاج إلى تنسيق بين الوكلاء.<br>
 انضم 2026-12-29
 </td>
 </tr>
